@@ -4,10 +4,6 @@
 
 以无生之觉悟为有生之事业，以悲观之心情过乐观之生活。
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/abcsxl/www/build.yml?branch=master&label=www%20build)](https://github.com/abcsxl/www/actions)
-[![License](https://img.shields.io/badge/license-MIT-blue)](https://opensource.org/licenses/MIT)
-[![GitHub Release](https://img.shields.io/github/v/release/abcsxl/www)](https://github.com/abcsxl/www/releases)
-
 </div>
 
 ## 开源项目
@@ -20,7 +16,6 @@
 | [smcrypto](https://github.com/abcsxl/smcrypto) | 国密算法 SM2 ~ SM4 实现 | C# |
 | [imagecopy](https://github.com/abcsxl/imagecopy) | 照片按拍摄日期归档小工具（MVVM / DevExpress / WinForm / .NET Framework 4.0） | C# |
 | [imagesweb](https://github.com/abcsxl/imagesweb) | ASP.NET Core MVC 图片展示 | C# |
-| [simate](https://github.com/abcsxl/simate) | ASP.NET Core 站点项目 | C# |
 | [helm-charts](https://github.com/abcsxl/helm-charts) | Helm Chart 仓库 | YAML |
 | [abcsxl.github.io](https://github.com/abcsxl/abcsxl.github.io) | GitHub Pages 站点 | CSS |
 
